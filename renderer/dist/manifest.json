@@ -1,0 +1,141 @@
+{
+  "version": "1.0.0",
+  "deliveryMode": "single-iife-inline-closures",
+  "identifierMangling": false,
+  "coreKernel": {
+    "file": "kernel.min.js",
+    "bytes": 67507,
+    "maxBudgetBytes": 73728,
+    "sha256": "50e328368a4ac80e3fa4345fbdbea621376efdd6225aeaf84e16155915b11c0a",
+    "modules": {
+      "bootstrap": {
+        "file": "bootstrap.js",
+        "rawBytes": 40337,
+        "minBytes": 32366
+      },
+      "hostBridge": {
+        "file": "host-bridge.js",
+        "rawBytes": 45053,
+        "minBytes": 34835
+      }
+    }
+  },
+  "inlineModules": {
+    "compositorFx": {
+      "inspectionFile": "chunks/compositorFx.min.js",
+      "delivery": "inline-in-bootstrap-deferred-eval",
+      "rawBytes": 28911,
+      "minBytes": 23979
+    },
+    "composerHud": {
+      "inspectionFile": "chunks/composerHud.min.js",
+      "delivery": "inline-in-bootstrap-deferred-eval",
+      "rawBytes": 77101,
+      "minBytes": 57659
+    },
+    "overviewCards": {
+      "inspectionFile": "chunks/overviewCards.min.js",
+      "delivery": "inline-in-bootstrap-deferred-eval",
+      "rawBytes": 23503,
+      "minBytes": 18416
+    },
+    "turnOverlay": {
+      "inspectionFile": "chunks/turnOverlay.min.js",
+      "delivery": "inline-in-bootstrap-deferred-eval",
+      "rawBytes": 88593,
+      "minBytes": 64847
+    },
+    "thinkingTranslator": {
+      "inspectionFile": "chunks/thinkingTranslator.min.js",
+      "delivery": "inline-in-bootstrap-deferred-eval",
+      "rawBytes": 29022,
+      "minBytes": 21619
+    },
+    "autoAllowGuard": {
+      "inspectionFile": "chunks/autoAllowGuard.min.js",
+      "delivery": "inline-in-bootstrap-deferred-eval",
+      "rawBytes": 34921,
+      "minBytes": 27729
+    },
+    "fileContextMenu": {
+      "inspectionFile": "chunks/fileContextMenu.min.js",
+      "delivery": "inline-in-bootstrap-deferred-eval",
+      "rawBytes": 17067,
+      "minBytes": 12257
+    },
+    "hyperDashboardView": {
+      "inspectionFile": "chunks/hyperDashboardView.min.js",
+      "delivery": "inline-in-bootstrap-deferred-eval",
+      "rawBytes": 44401,
+      "minBytes": 32671
+    }
+  },
+  "featureChunks": {
+    "compositorFx": {
+      "inspectionFile": "chunks/compositorFx.min.js",
+      "delivery": "inline-in-bootstrap-deferred-eval",
+      "rawBytes": 28911,
+      "minBytes": 23979
+    },
+    "composerHud": {
+      "inspectionFile": "chunks/composerHud.min.js",
+      "delivery": "inline-in-bootstrap-deferred-eval",
+      "rawBytes": 77101,
+      "minBytes": 57659
+    },
+    "overviewCards": {
+      "inspectionFile": "chunks/overviewCards.min.js",
+      "delivery": "inline-in-bootstrap-deferred-eval",
+      "rawBytes": 23503,
+      "minBytes": 18416
+    },
+    "turnOverlay": {
+      "inspectionFile": "chunks/turnOverlay.min.js",
+      "delivery": "inline-in-bootstrap-deferred-eval",
+      "rawBytes": 88593,
+      "minBytes": 64847
+    },
+    "thinkingTranslator": {
+      "inspectionFile": "chunks/thinkingTranslator.min.js",
+      "delivery": "inline-in-bootstrap-deferred-eval",
+      "rawBytes": 29022,
+      "minBytes": 21619
+    },
+    "autoAllowGuard": {
+      "inspectionFile": "chunks/autoAllowGuard.min.js",
+      "delivery": "inline-in-bootstrap-deferred-eval",
+      "rawBytes": 34921,
+      "minBytes": 27729
+    },
+    "fileContextMenu": {
+      "inspectionFile": "chunks/fileContextMenu.min.js",
+      "delivery": "inline-in-bootstrap-deferred-eval",
+      "rawBytes": 17067,
+      "minBytes": 12257
+    },
+    "hyperDashboardView": {
+      "inspectionFile": "chunks/hyperDashboardView.min.js",
+      "delivery": "inline-in-bootstrap-deferred-eval",
+      "rawBytes": 44401,
+      "minBytes": 32671
+    }
+  },
+  "safeMarkdownRendererBytes": 2778,
+  "productionBundle": {
+    "file": "bootstrap.min.js",
+    "deliveredOnInitialInjectBytes": 327324,
+    "maxBudgetBytes": 327680,
+    "bytes": 327324,
+    "sha256": "7b98300ebb2feb0052b4bbc3ededd127ab435759a326bf58766f92a31509e51d"
+  },
+  "gates": {
+    "syntaxValid": true,
+    "cdpWrapperValid": true,
+    "identifierManglingDisabled": true,
+    "shorthandAnchorPreserved": true,
+    "zeroDebugger": true,
+    "zeroCreateRoot": true,
+    "zeroInnerHtmlInTranslator": true,
+    "zeroFilterInSidebarBeam": true
+  }
+}

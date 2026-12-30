@@ -1,0 +1,28 @@
+{
+  "command": "node",
+  "args": [
+    "--no-warnings=ExperimentalWarning",
+    "main.mjs"
+  ],
+  "env": {
+    "AGY_HYPER_VERSION": "1.0.0",
+    "NODE_USE_ENV_PROXY": "0"
+  },
+  "restart_policy": "always",
+  "display_name": "Hyper",
+  "description": "Zero-compromise native context telemetry, consistency-first SQLite WAL OLAP engine, streaming thinking translation, and turn overlays.",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": false
+  },
+  "ui_config": {
+    "display_name": "Hyper",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "Hyper"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+# Release artifacts & test scratch
+release-dist/
+.test-*/
+*.tmp
+*.log
+
+# Dependencies (project is strictly zero-dependency)
+node_modules/
+
+# OS & editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp

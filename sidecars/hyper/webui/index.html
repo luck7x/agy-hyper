@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark light" />
+  <title>Agy Hyper</title>
+  <script src="/preload.js"></script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <svg id="svg-seed" hidden aria-hidden="true" width="0" height="0"></svg>
+
+  <div id="hyper-root" class="hyper-root" data-view="auto">
+    <header class="boot-card" id="hyper-boot">
+      <div class="boot-row">
+        <span class="status-dot" data-state="standby"></span>
+        <strong class="boot-title">Agy Hyper</strong>
+      </div>
+      <p class="boot-sub">Initializing Sidecar SDK UI…</p>
+    </header>
+    <noscript>
+      <section class="boot-card">
+        <strong>JavaScript Required</strong>
+        <p>Agy Hyper Sidecar WebUI requires JavaScript enabled in the webview.</p>
+      </section>
+    </noscript>
+  </div>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
